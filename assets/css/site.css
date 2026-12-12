@@ -15,6 +15,8 @@
   --brick: #B93A22;
   --indigo: #2E2A8F;
   --sakura: #D9577E;
+  --teal: #1C808B;
+  --wood: #6B4426;
   --back: #16234F;
   --back-2: #1D2E66;
 
@@ -248,7 +250,7 @@ a:hover { opacity: 0.85; }
 
 .tcg--sr { --frame: var(--indigo); --frame-inset: rgba(255, 255, 255, 0.18); --tilt: -1.5deg; --stat-fg: var(--cream); }
 .tcg--lus { --frame: var(--sakura); --frame-inset: rgba(255, 255, 255, 0.25); --tilt: 1deg; --stat-fg: var(--ink); --stamp-tilt: -4deg; }
-.tcg--cne { --frame: var(--brick); --frame-inset: rgba(255, 255, 255, 0.2); --tilt: -1deg; --stat-fg: var(--cream); --stamp-tilt: 3deg; }
+.tcg--cne { --frame: var(--teal); --frame-inset: rgba(255, 255, 255, 0.2); --tilt: -1deg; --stat-fg: var(--cream); --stamp-tilt: 3deg; }
 
 .tcg--sr .tcg__art { background: #05060A; }
 .tcg--sr .tcg__art img { transform: scale(1.7); transform-origin: 80% 75%; }
@@ -266,6 +268,9 @@ a:hover { opacity: 0.85; }
   background: var(--brick); border: 2px solid var(--ink);
 }
 .tcg__stamp--cream { background: var(--cream); }
+
+.tcg--tu { --frame: var(--wood); --frame-inset: rgba(255, 255, 255, 0.2); --tilt: 1.5deg; --stat-fg: var(--cream); --stamp-tilt: -3deg; }
+.note__links a + a { white-space: nowrap; }
 
 /* ---------- Sections ---------- */
 
